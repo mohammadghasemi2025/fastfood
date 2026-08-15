@@ -518,3 +518,64 @@ html {
     margin-bottom: 40px;
 }
 /* end recommendation */
+
+/* start popular */
+.popular_sec {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)),
+        url("../imgs/fav-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* end popular */
+
+/* start comments */
+.comments_section {
+    background-image: url("../imgs/special-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 100px 0;
+}
+.comments_box {
+    /* background-color: #ffd640; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.comment_item {
+    background-color: #ffffff;
+    margin: 15px 0;
+    width: 49%;
+    padding: 30px 30px;
+    border-radius: 15px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+}
+.comment_item p {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.5;
+    color: gray;
+}
+.comments_person {
+    /* background-color: #e046ff; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.comments_person img {
+    width: 80px;
+    border-radius: 50%;
+}
+.comments_person span {
+    /* background-color: #ffb91a; */
+    color: #a5141a;
+    display: block;
+    padding-left: 10px;
+    /* font-size: 20px; */
+    font-weight: 700;
+}
+/* end comments */
+
