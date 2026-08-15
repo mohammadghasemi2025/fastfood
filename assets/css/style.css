@@ -611,14 +611,13 @@ html {
     line-height: 1.5;
 }
 .app_right {
-    /* background-color: #bc35ff; */
     width: 49%;
     display: flex;
     justify-content: start;
     align-items: center;
 }
-.app_img img {
-    width: 100%;
+.app_img {
+    width: 70%;
 }
 /* end app online */
 
