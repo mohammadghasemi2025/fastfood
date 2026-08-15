@@ -579,3 +579,72 @@ html {
 }
 /* end comments */
 
+/* start app online */
+.app_section {
+    padding: 80px 0;
+}
+.app_content {
+    display: flex;
+    justify-content: space-between;
+}
+.app_left {
+    width: 49%;
+}
+.app_card {
+    padding: 50px 35px;
+}
+.app_card h2 {
+    color: #a5141a;
+    font-size: 28px;
+    font-weight: 500;
+}
+.app_card h3 {
+    font-size: 60px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 1;
+    margin: 35px 0;
+}
+.app_card p {
+    color: gray;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.app_right {
+    /* background-color: #bc35ff; */
+    width: 49%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.app_img img {
+    width: 100%;
+}
+/* end app online */
+
+/* start download bar */
+.dowload_secton {
+    padding: 25px 0;
+}
+.download_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.download_content h3 {
+    font-size: 25px;
+    color: white;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.download_content a {
+    background-color: #ffb91a;
+    transition: all 0.3s;
+}
+.download_content a:hover {
+    background-color: #fff;
+    color: #000000;
+}
+/* end download bar */
+
+
