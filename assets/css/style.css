@@ -163,3 +163,118 @@ html {
   color: rgba(255, 255, 255, 0.944);
 }
 /* end header  */
+
+/* start category */
+.category_section {
+    padding: 60px 0;
+}
+.category_content {
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.category_item {
+    border-radius: 7px;
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+    border: 1px solid transparent;
+    transition: all 0.3s;
+}
+.category_item:hover {
+    border-color: #ffb91a;
+}
+.category_img_box {
+    height: 100px;
+}
+.category_img {
+    width: 90px;
+}
+.category_text {
+    letter-spacing: 1px;
+    font-weight: 400;
+    font-size: 20px;
+}
+/* end category */
+
+/* start offer */
+.offer_section {
+    padding: 100px 0;
+    background-image: url("../imgs/special-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.offer_content {
+    display: flex;
+    justify-content: space-between;
+}
+/* start left container  */
+.offer_left {
+    width: 48%;
+}
+.offer_card {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../imgs/6.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 120px 60px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: start;
+}
+.offer_card h3 {
+    font-size: 50px;
+    width: 45%;
+    color: white;
+    line-height: 1;
+    font-weight: 300;
+}
+.offer_card p {
+    font-size: 14.5px;
+    text-transform: uppercase;
+    margin: 10px 0;
+    line-height: 1.8;
+    width: 75%;
+    color: white;
+}
+.offer_card span {
+    display: block;
+    margin-bottom: 60px;
+    font-size: 34px;
+}
+/* end left container  */
+.offer_right {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.offer_card_mini {
+    padding: 40px 60px;
+}
+.offer_card_mini1_bg {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../imgs/7.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.offer_card_mini2_bg {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../imgs/8.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.offer_card_mini span {
+    margin-bottom: 0;
+}
+/* end offer */
